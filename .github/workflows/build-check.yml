@@ -1,0 +1,72 @@
+# Builds your project on Linux every time you push.
+#
+# Your laptop ignores capital letters in file names. The servers websites run on do not.
+# So an import like './components/Header' finds header.jsx on your laptop and fails on a
+# real server. This check builds the project the way a server would, so you find out now.
+#
+# Green check on GitHub: your project builds. Red X: click it and read the error.
+
+name: Build check
+
+on:
+  push:
+  workflow_dispatch:
+
+concurrency:
+  group: build-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Module 1 file checklist (information only, never fails)
+        if: always()
+        run: |
+          have() { if [ -e "$1" ]; then echo "- ✅ \`$1\`"; else echo "- ⬜ \`$1\`"; fi; }
+          dep()  { if grep -q "\"$1\"" package.json; then echo "- ✅ $1"; else echo "- ⬜ $1"; fi; }
+          {
+            echo "## Module 1 checklist"
+            echo
+            echo "This list checks that files exist with the exact names the assignment uses."
+            echo "It does not grade your work, and it never turns the check red."
+            echo
+            echo "### Files"
+            for f in postcss.config.cjs \
+                     src/components/Header.jsx src/components/Header.css \
+                     src/data/classes.js \
+                     src/components/ClassCard.jsx src/components/ClassCard.css \
+                     src/components/Footer.jsx src/components/WeekDay.jsx; do
+              have "$f"
+            done
+            echo
+            echo "### Packages in package.json"
+            for d in @mantine/core @mantine/hooks postcss postcss-preset-mantine \
+                     postcss-simple-vars react-router-dom @tabler/icons-react; do
+              dep "$d"
+            done
+            echo
+            echo "### Things worth a second look"
+            for f in postcss.config.*; do
+              if [ -e "$f" ] && [ "$f" != postcss.config.cjs ]; then
+                echo "- ⚠️ Found \`$f\`. The assignment's file is \`postcss.config.cjs\`, with a \"c\" before \"js\"."
+              fi
+            done
+            if [ -e src/data/classes.js ] && grep -qE '\b12:[0-5][0-9] ?AM' src/data/classes.js; then
+              echo "- ⚠️ \`src/data/classes.js\` has a time in the 12 AM hour (just after midnight). Check that's what you meant."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Install packages
+        run: npm ci || npm install
+
+      - name: Build the project like a server would
+        run: npm run build
