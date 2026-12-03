@@ -1,27 +1,38 @@
 .header {
- background: linear-gradient(135deg, #1a5490 0%, #2c5aa0 100%);
- color: white;
+ background: linear-gradient(135deg, var(--primary-dark) 0%, var(--accent-color) 100%);
+ color: var(--text-light);
  padding: 2rem;
  margin-bottom: 2rem;
 }
+
+
 
 
 .header-content {
  max-width: 1200px;
  margin: 0 auto;
  text-align: center;
+ position: relative;
+top: px;
+bottom: 40px;
 }
 
 
+
+
 .header h1 {
- color: white;
- font-size: 3rem;
+ color: var(--text-light);
+ font-size: 6.75rem;
  margin-bottom: 0.5rem;
 }
 
 
+
+
 .header h2 {
- color: #f0ad4e;
+ color: var(--accent-color);
  font-size: 1.5rem;
  margin-top: 0;
 }
+
+

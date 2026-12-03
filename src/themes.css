@@ -1,0 +1,110 @@
+/* ===== CSS VARIABLES FOR LIGHT MODE (DEFAULT) ===== */
+
+
+
+
+:root {
+ /* Primary Brand Colors */
+ --primary-dark: #0004ff;
+ --accent-color: #ff0000;
+ --accent-secondary: #000000;
+
+
+
+
+ /* Text Colors */
+ --text-dark: #0026ff;
+ --text-light: #ffe600;
+ --text-muted: #020202;
+
+
+
+
+ /* Background Colors */
+ --background-light: #5900ff;
+ --background-white: hsl(0, 0%, 0%);
+ --background-dark: #00ffbf;
+}
+
+
+
+
+/* ===== CSS VARIABLES FOR DARK MODE ===== */
+
+
+
+
+[data-theme="dark"] {
+ /* Primary Brand Colors */
+ --primary-dark: #YOUR_COLOR_HERE;
+ --accent-color: black;
+ --accent-secondary: #ffe600;
+
+
+
+
+ /* Text Colors */
+ --text-dark: #000000;
+ --text-light: #000000;
+ --text-muted: #ff0000;
+
+
+
+
+ /* Background Colors */
+ --background-light: #ff0000;
+ --background-white: #ffffff;
+ --background-dark: #000000;
+
+ .header h2 {
+ color: var(#ffe600);
+ font-size: 1.5rem;
+ margin-top: 0;
+}
+}
+
+
+
+
+/* Smooth transitions when theme changes */
+* {
+ transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+
+
+
+/* **Example Color Schemes (for inspiration - create your own!):**
+
+
+
+
+Example 1: Ocean Theme
+
+
+
+
+Light mode:
+- Primary dark: #0077be
+- Accent color: #00c4cc
+- Accent secondary: #7fcdff
+- Text dark: #1a1a1a
+- Text light: #ffffff
+- Text muted: #666666
+- Background light: #f0f8ff
+- Background white: #ffffff
+- Background dark: #e6f3ff
+
+
+
+
+Dark mode:
+- Primary dark: #003d5c
+- Accent color: #00e5ff
+- Accent secondary: #4fc3f7
+- Text dark: #e0e0e0
+- Text light: #ffffff
+- Text muted: #aaaaaa
+- Background light: #1a2332
+- Background white: #0d1621
+- Background dark: #000a12 */
