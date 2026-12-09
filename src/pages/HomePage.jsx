@@ -53,7 +53,7 @@ function HomePage() {
      <Paper shadow="sm" p="md" radius="md" withBorder>
        <div className="calendar-container">
          <iframe
-           src="PASTE_YOUR_GOOGLE_CALENDAR_EMBED_URL_HERE"
+           src="https://calendar.google.com/calendar/embed?src=c_67bda07d09454cfd7a1712f139c114fe05e8e8c525182e37f1e61a47cfe935d7%40group.calendar.google.com&ctz=America%2FDenver"
            className="google-calendar"
            frameBorder="0"
            scrolling="no"

@@ -55,10 +55,19 @@ function Navigation({ currentPage, onPageChange }) {
          <Button
            variant={currentPage === 'about' ? 'filled' : 'subtle'}
            onClick={() => onPageChange('about')}
+
+    
+           
+
          >
            About Me
          </Button>
-
+<Button
+           variant={currentPage === 'aichat' ? 'filled' : 'subtle'}
+           onClick={() => onPageChange('aichat')}
+         >
+                  AI Chat
+         </Button>
 
 
 

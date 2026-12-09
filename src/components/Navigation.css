@@ -1,5 +1,5 @@
 .navigation {
- background: linear-gradient(135deg, #1a5490 0%, #2c5aa0 100%);
+ background: linear-gradient(135deg, #ff0000 0%, #0004ff 100%);
  padding: 1rem 0;
  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
  margin-bottom: 2rem;
@@ -15,6 +15,7 @@
  display: flex;
  justify-content: space-between;
  align-items: center;
+ background-color: #000000;
 }
 
 
@@ -23,12 +24,12 @@
 .nav-brand {
  font-size: 1.5rem;
  font-weight: bold;
- color: #f0ad4e;
+ color: #ffe600;
 }
 
 
 
 
 .nav-links button {
- color: white;
+ color: #ffe600;
 }

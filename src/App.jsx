@@ -6,6 +6,7 @@ import HomePage from './pages/HomePage'
 import ClassesPage from './pages/ClassesPage'
 import CalendarPage from './pages/CalendarPage'
 import AboutPage from './pages/AboutPage'
+import AIChatPage from './pages/AIChatPage'
 import './App.css'
 
 
@@ -34,6 +35,8 @@ function App() {
    pageContent = <CalendarPage />
  } else if (currentPage === 'about') {
    pageContent = <AboutPage />
+ } else if (currentPage === 'aichat') {
+  pageContent = <AIChatPage />
  }
 
 
