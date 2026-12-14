@@ -19,7 +19,7 @@ function WeekDay() {
 
 
  return (
-   <Paper className= "weekday" w="sm" p="lg" radius="md" withBorder style={{ textAlign: 'center', marginBottom: '2rem', marginLeft:'0%', paddingLeft: '100%'}}>
+   <Paper className= "weekday" p="lg" radius="md" withBorder style={{ textAlign: 'center', marginBottom: '2rem' }}>
      <Text size="sm" c="#FFE600" mb={4}>Today is</Text>
      <Text size="xl" fw={700} c="#FFE600">{dayName}</Text>
    </Paper>
