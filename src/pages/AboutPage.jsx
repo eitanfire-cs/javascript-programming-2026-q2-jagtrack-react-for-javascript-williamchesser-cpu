@@ -13,7 +13,7 @@ function AboutPage() {
      <Card shadow="sm" padding="lg" radius="md" withBorder className="profile-section">
        <Stack align="center" gap="md">
          <Image
-           src="/images/profile.jpg"
+           src=".\images\Tahoe123.avif"
            alt="My profile photo"
            radius="50%"
            h={200}
@@ -61,7 +61,7 @@ function AboutPage() {
        <List spacing="sm">
          <List.Item>Success</List.Item>
          <List.Item>Happiness</List.Item>
-         <List.Item>Freedom</List.Item>
+         <List.Item>Growth</List.Item>
        </List>
      </Card>
 
