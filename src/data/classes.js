@@ -16,7 +16,7 @@ export const classes = [
    name: 'JavaScript Programming',
    time: '10:00 AM - 11:30 AM',
    description: 'In this course you will learn how to build modern, responsive websites and interactive web applications using React. You will also be able to undertstand how to create interactive code and art. This class is a fun and creative route that leads to a better understanding of technology and interactivity with AI and coding.',
-   canvasUrl: 'https://jajags.instructure.com/courses/3439',
+   canvasUrl: 'http s://jajags.instructure.com/courses/3439',
    color: '#fffb00'
  },
  {

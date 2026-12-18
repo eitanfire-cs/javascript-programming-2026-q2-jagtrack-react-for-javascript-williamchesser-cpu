@@ -8,6 +8,7 @@ import CalendarPage from './pages/CalendarPage'
 import AboutPage from './pages/AboutPage'
 import AIChatPage from './pages/AIChatPage'
 import './App.css'
+import AboutJA from './pages/AboutJA'
 
 
 
@@ -37,6 +38,8 @@ function App() {
    pageContent = <AboutPage />
  } else if (currentPage === 'aichat') {
   pageContent = <AIChatPage />
+  } else if (currentPage === 'aboutja') {
+  pageContent = <AboutJA />
  }
 
 

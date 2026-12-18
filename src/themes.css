@@ -13,7 +13,7 @@
 
 
  /* Text Colors */
- --text-dark: #0026ff;
+ --text-dark: #ffe600;
  --text-light: #ffe600;
  --text-muted: #020202;
 
@@ -21,7 +21,7 @@
 
 
  /* Background Colors */
- --background-light: #5900ff;
+ --background-light: #0004ff;
  --background-white: hsl(0, 0%, 0%);
  --background-dark: #00ffbf;
 }

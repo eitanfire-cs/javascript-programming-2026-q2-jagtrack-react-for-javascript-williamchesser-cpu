@@ -15,7 +15,7 @@ function HomePage() {
 
 
      <Title order={2} ta="center" mb="md">My 4 Classes</Title>
-     <Text ta="center" c="dimmed" mb="xl">
+     <Text ta="center" c="#ffe600" mb="xl">
        Current Quarter
      </Text>
 
@@ -43,7 +43,7 @@ function HomePage() {
 
      {/* Upcoming Assignments Section */}
      <Title order={2} ta="center" mb="md">Upcoming Assignments</Title>
-     <Text ta="center" c="dimmed" mb="xl">
+     <Text ta="center" c="#ffe600" mb="xl">
        Your Canvas assignments sync automatically
      </Text>
 

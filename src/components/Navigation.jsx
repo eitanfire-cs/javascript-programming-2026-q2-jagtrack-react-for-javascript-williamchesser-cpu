@@ -68,7 +68,12 @@ function Navigation({ currentPage, onPageChange }) {
          >
                   AI Chat
          </Button>
-
+<Button
+           variant={currentPage === 'aboutja' ? 'filled' : 'subtle'}
+           onClick={() => onPageChange('aboutja')}
+         >
+                 AboutJA
+         </Button>
 
 
          {/* Theme toggle button */}
